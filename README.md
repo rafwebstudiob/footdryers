@@ -91,16 +91,16 @@ Official images from Veltia’s foot dryer category page, https://veltia.com/en/
 
 ## Image sources — venue and hero photos
 
-Pexels photos are free for commercial use and attribution is not required: https://www.pexels.com/license/ . The Wikimedia Commons photo is CC0. Photos are illustrative and do not show Veltia customers or installations.
+Venue images are AI-generated illustrations created for this website on 1 January 2027. They do not show customers, products or installations.
 
-1. **Home hero** — `img/hero-hotel-indoor-pool.webp` and `img/hero-hotel-indoor-pool-800.webp`. Page: https://www.pexels.com/photo/36284156/ . Author: Ryan Lansdown. License: Pexels License (https://www.pexels.com/license/). Used on: /, and as the social sharing image on pages without a venue photo.
-2. **Hotels** — `img/venue-hotels.webp`. Page: https://www.pexels.com/photo/interior-design-of-a-hotel-lobby-12284844/ . Author: Katie Cerami. License: Pexels License (https://www.pexels.com/license/). Used on: /, /hotels/.
-3. **Airports** — `img/venue-airports.webp`. Page: https://www.pexels.com/photo/interior-of-an-airport-terminal-11786851/ . Author: Milind Shah. License: Pexels License (https://www.pexels.com/license/). Used on: /, /airports/.
-4. **Spas** — `img/venue-spas.webp`. Page: https://www.pexels.com/photo/a-sauna-interior-25084818/ . Author: Gustavo Galeano Maz. License: Pexels License (https://www.pexels.com/license/). Used on: /, /spas/.
-5. **Gyms** — `img/venue-gyms.webp`. Page: https://www.pexels.com/photo/empty-interior-of-gym-17227607/ . Author: hi room. License: Pexels License (https://www.pexels.com/license/). Used on: /, /gyms/.
-6. **Swimming pools** — `img/venue-swimming-pools.webp`. Page: https://www.pexels.com/photo/a-swimming-pool-24441673/ . Author: Scott Fenwick. License: Pexels License (https://www.pexels.com/license/). Used on: /, /swimming-pools/.
-7. **Care homes** — `img/venue-care-homes.webp`. Page: https://commons.wikimedia.org/wiki/File:Denkmalgesch%C3%BCtztes_Altenheim_Penzberg_Zugspitzstra%C3%9Fe_2011-04-11.jpg . Author: Alexander Peren. License: CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/). Used on: /, /care-homes/.
-8. **Mosques** — `img/venue-mosques.webp`. Page: https://www.pexels.com/photo/elegant-mosque-interior-with-arched-design-31384972/ . Author: M. Omar. License: Pexels License (https://www.pexels.com/license/). Used on: /, /mosques/.
+1. **Home hero** — `img/hero-luxury-hotel-spa.webp`, `img/hero-luxury-hotel-spa-800.webp` and `img/hero-luxury-hotel-spa-640.webp`. Used on: /, and as the social sharing image on pages without a venue photo.
+2. **Hotels** — `img/luxury-hotels.webp` and `img/luxury-hotels-480.webp`. Used on: /, /hotels/.
+3. **Airports** — `img/luxury-airports.webp` and `img/luxury-airports-480.webp`. Used on: /, /airports/.
+4. **Spas** — `img/luxury-spas.webp` and `img/luxury-spas-480.webp`. Used on: /, /spas/.
+5. **Gyms** — `img/luxury-gyms.webp` and `img/luxury-gyms-480.webp`. Used on: /, /gyms/.
+6. **Swimming Pools** — `img/luxury-swimming-pools.webp` and `img/luxury-swimming-pools-480.webp`. Used on: /, /swimming-pools/.
+7. **Care Homes** — `img/luxury-care-homes.webp` and `img/luxury-care-homes-480.webp`. Used on: /, /care-homes/.
+8. **Mosques** — `img/luxury-mosques.webp` and `img/luxury-mosques-480.webp`. Used on: /, /mosques/.
 
 ## Fonts
 
