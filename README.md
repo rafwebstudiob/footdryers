@@ -102,6 +102,9 @@ Venue images are AI-generated illustrations created for this website on 1 Januar
 7. **Care Homes** — `img/luxury-care-homes.webp` and `img/luxury-care-homes-480.webp`. Used on: /, /care-homes/.
 8. **Mosques** — `img/luxury-mosques.webp` and `img/luxury-mosques-480.webp`. Used on: /, /mosques/.
 
+9. **Buying guide** — `img/luxury-buying-guide-changing-room.webp` and `img/luxury-buying-guide-changing-room-640.webp`. Used on: /buying-guide/.
+10. **Distributors** — `img/luxury-distributors-wellness-reception.webp` and `img/luxury-distributors-wellness-reception-640.webp`. Used on: /distributors/.
+
 ## Fonts
 
 Inter and Instrument Serif are self-hosted under the SIL Open Font License. License files are in `fonts/`.
