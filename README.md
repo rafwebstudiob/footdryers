@@ -93,7 +93,7 @@ Official images from Veltia’s foot dryer category page, https://veltia.com/en/
 
 Venue images are AI-generated illustrations created for this website on 1 January 2027. They do not show customers, products or installations.
 
-1. **Home hero** — `img/hero-luxury-hotel-spa.webp`, `img/hero-luxury-hotel-spa-800.webp` and `img/hero-luxury-hotel-spa-640.webp`. Used on: /, and as the social sharing image on pages without a venue photo.
+1. **Home hero** — `img/hero-luxury-hotel-spa.webp`, `img/hero-luxury-hotel-spa-800.webp`, `img/hero-luxury-hotel-spa-640.webp`, `img/hero-luxury-hotel-spa-v2.webp` and `img/hero-luxury-hotel-spa-phone.webp`. Used on: /, and as the social sharing image on pages without a venue photo.
 2. **Hotels** — `img/luxury-hotels.webp` and `img/luxury-hotels-480.webp`. Used on: /, /hotels/.
 3. **Airports** — `img/luxury-airports.webp` and `img/luxury-airports-480.webp`. Used on: /, /airports/.
 4. **Spas** — `img/luxury-spas.webp` and `img/luxury-spas-480.webp`. Used on: /, /spas/.
