@@ -93,7 +93,7 @@ Official images from Veltia’s foot dryer category page, https://veltia.com/en/
 
 Pexels photos are free for commercial use and attribution is not required: https://www.pexels.com/license/ . The Wikimedia Commons photo is CC0. Photos are illustrative and do not show Veltia customers or installations.
 
-1. **Home hero** — `img/hero-hotel-pool.webp`. Page: https://www.pexels.com/photo/indoor-swimming-pool-of-a-hotel-12161291/ . Author: Josh Feliciano. License: Pexels License (https://www.pexels.com/license/). Used on: /.
+1. **Home hero** — `img/hero-hotel-indoor-pool.webp` and `img/hero-hotel-indoor-pool-800.webp`. Page: https://www.pexels.com/photo/36284156/ . Author: Ryan Lansdown. License: Pexels License (https://www.pexels.com/license/). Used on: /, and as the social sharing image on pages without a venue photo.
 2. **Hotels** — `img/venue-hotels.webp`. Page: https://www.pexels.com/photo/interior-design-of-a-hotel-lobby-12284844/ . Author: Katie Cerami. License: Pexels License (https://www.pexels.com/license/). Used on: /, /hotels/.
 3. **Airports** — `img/venue-airports.webp`. Page: https://www.pexels.com/photo/interior-of-an-airport-terminal-11786851/ . Author: Milind Shah. License: Pexels License (https://www.pexels.com/license/). Used on: /, /airports/.
 4. **Spas** — `img/venue-spas.webp`. Page: https://www.pexels.com/photo/a-sauna-interior-25084818/ . Author: Gustavo Galeano Maz. License: Pexels License (https://www.pexels.com/license/). Used on: /, /spas/.
