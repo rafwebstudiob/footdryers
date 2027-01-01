@@ -1,3 +1,4 @@
-# PREVIEW: replace this file at launch. See README.md.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://footdryers.com/sitemap.xml
